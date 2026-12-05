@@ -1,0 +1,20 @@
+{
+  "name": "py_multibase",
+  "package": "py-multibase",
+  "version": "1.0.0",
+  "title": "مكتبة py_multibase — مكتبة multibase للغة APL للغة APL",
+  "description": "مكتبة multibase للغة APL. كلمات عربية للغة APL تلف حزمة multibase.",
+  "entry": "py_multibase_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-multibase"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_multibase"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_multibase"
+}
